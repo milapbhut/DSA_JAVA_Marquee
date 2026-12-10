@@ -1,13 +1,13 @@
 {
-  "totalSolved": 122,
-  "currentStreak": 2,
+  "totalSolved": 123,
+  "currentStreak": 1,
   "maxStreak": 6,
-  "lastSyncDate": "2026-09-29",
+  "lastSyncDate": "2026-12-10",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 60,
     "medium": 30,
-    "hard": 2,
+    "hard": 3,
     "basic": 30
   },
   "syncedProblems": {
@@ -132,7 +132,8 @@
     "LeetCode_Find_Minimum_in_Rotated_Sorted_Array": true,
     "LeetCode_Find_Minimum_in_Rotated_Sorted_Array_II": true,
     "LeetCode_Find_Peak_Element": true,
-    "GeeksForGeeks_Search_in_an_almost_Sorted_Array": true
+    "GeeksForGeeks_Search_in_an_almost_Sorted_Array": true,
+    "GeeksForGeeks_Shortest_Cycle": true
   },
   "activityHistory": {
     "2026-07-30": 25,
@@ -156,9 +157,10 @@
     "2026-08-31": 3,
     "2026-09-01": 1,
     "2026-09-28": 3,
-    "2026-09-29": 1
+    "2026-09-29": 1,
+    "2026-12-10": 1
   },
   "todayProblems": [
-    "Search in an almost Sorted Array"
+    "Shortest Cycle"
   ]
 }

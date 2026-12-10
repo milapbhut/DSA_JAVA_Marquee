@@ -122,3 +122,4 @@
 | 120 | [Find Minimum in Rotated Sorted Array II](./LeetCode/Hard/Find%20Minimum%20in%20Rotated%20Sorted%20Array%20II) | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | Hard | 28 Sept 2026 | 11:24 am |
 | 121 | [Find Peak Element](./LeetCode/Medium/Find%20Peak%20Element) | [LeetCode](https://leetcode.com/problems/find-peak-element/) | Medium | 28 Sept 2026 | 01:32 pm |
 | 122 | [Search in an almost Sorted Array](./GeeksForGeeks/Medium/Search%20in%20an%20almost%20Sorted%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/search-in-an-almost-sorted-array/1) | Medium | 29 Sept 2026 | 11:16 am |
+| 123 | [Shortest Cycle](./GeeksForGeeks/Hard/Shortest%20Cycle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/shortest-cycle/1) | Hard | 10 Dec 2026 | 10:09 am |
