@@ -1,11 +1,11 @@
 {
-  "totalSolved": 126,
+  "totalSolved": 127,
   "currentStreak": 1,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
-    "easy": 61,
+    "easy": 62,
     "medium": 30,
     "hard": 3,
     "basic": 32
@@ -136,7 +136,8 @@
     "GeeksForGeeks_Shortest_Cycle": true,
     "GeeksForGeeks_1_to_n_Without_Loop": true,
     "GeeksForGeeks_Print_n_to_1_Without_Loop": true,
-    "GeeksForGeeks_Sum_Of_Digits": true
+    "GeeksForGeeks_Sum_Of_Digits": true,
+    "LeetCode_Subtract_the_Product_and_Sum_of_Digits_of_an_Integer": true
   },
   "activityHistory": {
     "2026-07-30": 25,
@@ -162,11 +163,12 @@
     "2026-09-28": 3,
     "2026-09-29": 1,
     "2026-12-10": 1,
-    "2026-12-31": 3
+    "2026-12-31": 4
   },
   "todayProblems": [
     "1 to n Without Loop",
     "Print n to 1 Without Loop",
-    "Sum Of Digits"
+    "Sum Of Digits",
+    "Subtract the Product and Sum of Digits of an Integer"
   ]
 }

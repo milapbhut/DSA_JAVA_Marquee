@@ -125,3 +125,4 @@
 | 123 | [Shortest Cycle](./GeeksForGeeks/Hard/Shortest%20Cycle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/shortest-cycle/1) | Hard | 10 Dec 2026 | 10:09 am |
 | 124 | [1 to n Without Loop](./GeeksForGeeks/Basic/1%20to%20n%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1) | Basic | 31 Dec 2026 | 08:33 am |
 | 125 | [Sum Of Digits](./GeeksForGeeks/Easy/Sum%20Of%20Digits) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | Easy | 31 Dec 2026 | 09:00 am |
+| 126 | [Subtract the Product and Sum of Digits of an Integer](./LeetCode/Easy/Subtract%20the%20Product%20and%20Sum%20of%20Digits%20of%20an%20Integer) | [LeetCode](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | 31 Dec 2026 | 09:07 am |
