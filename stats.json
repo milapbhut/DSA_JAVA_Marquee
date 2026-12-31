@@ -1,11 +1,11 @@
 {
-  "totalSolved": 125,
+  "totalSolved": 126,
   "currentStreak": 1,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 60,
+    "easy": 61,
     "medium": 30,
     "hard": 3,
     "basic": 32
@@ -135,7 +135,8 @@
     "GeeksForGeeks_Search_in_an_almost_Sorted_Array": true,
     "GeeksForGeeks_Shortest_Cycle": true,
     "GeeksForGeeks_1_to_n_Without_Loop": true,
-    "GeeksForGeeks_Print_n_to_1_Without_Loop": true
+    "GeeksForGeeks_Print_n_to_1_Without_Loop": true,
+    "GeeksForGeeks_Sum_Of_Digits": true
   },
   "activityHistory": {
     "2026-07-30": 25,
@@ -161,10 +162,11 @@
     "2026-09-28": 3,
     "2026-09-29": 1,
     "2026-12-10": 1,
-    "2026-12-31": 2
+    "2026-12-31": 3
   },
   "todayProblems": [
     "1 to n Without Loop",
-    "Print n to 1 Without Loop"
+    "Print n to 1 Without Loop",
+    "Sum Of Digits"
   ]
 }

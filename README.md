@@ -124,3 +124,4 @@
 | 122 | [Search in an almost Sorted Array](./GeeksForGeeks/Medium/Search%20in%20an%20almost%20Sorted%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/search-in-an-almost-sorted-array/1) | Medium | 29 Sept 2026 | 11:16 am |
 | 123 | [Shortest Cycle](./GeeksForGeeks/Hard/Shortest%20Cycle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/shortest-cycle/1) | Hard | 10 Dec 2026 | 10:09 am |
 | 124 | [1 to n Without Loop](./GeeksForGeeks/Basic/1%20to%20n%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1) | Basic | 31 Dec 2026 | 08:33 am |
+| 125 | [Sum Of Digits](./GeeksForGeeks/Easy/Sum%20Of%20Digits) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | Easy | 31 Dec 2026 | 09:00 am |
